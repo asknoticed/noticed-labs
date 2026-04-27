@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "noticed-labs",
+  "description": "Production skills from noticed.so — disciplined benchmark loops for database queries and LLM agent evals.",
+  "owner": {
+    "name": "noticed",
+    "url": "https://noticed.so"
+  },
+  "plugins": [
+    {
+      "name": "noticed-labs",
+      "description": "Two skills for disciplined, benchmark-driven optimization: query-optimization-lab and agent-eval-lab.",
+      "category": "development",
+      "source": "./",
+      "homepage": "https://github.com/noticedso/noticed-labs"
+    }
+  ]
+}

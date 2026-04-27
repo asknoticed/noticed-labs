@@ -1,0 +1,22 @@
+{
+  "name": "noticed-labs",
+  "version": "0.1.0",
+  "description": "Two production skills from noticed.so for disciplined, benchmark-driven optimization: query-optimization-lab (database queries) and agent-eval-lab (LLM agent behavior). Both follow the same loop — measure, hypothesize, change one thing, re-measure, keep/discard.",
+  "author": {
+    "name": "noticed",
+    "url": "https://noticed.so"
+  },
+  "homepage": "https://github.com/noticedso/noticed-labs",
+  "repository": "https://github.com/noticedso/noticed-labs",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "skills",
+    "evals",
+    "query-optimization",
+    "clickhouse",
+    "postgres",
+    "benchmark",
+    "agent"
+  ]
+}
