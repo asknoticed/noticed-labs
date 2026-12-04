@@ -15,14 +15,14 @@ see [WORKSHOP.md](WORKSHOP.md) for the full guide.
 
 ```bash
 # install via Claude Code plugin marketplace
-/plugin marketplace add noticedso/noticed-labs
+/plugin marketplace add asknoticed/noticed-labs
 /plugin install noticed-labs@noticed-labs
 ```
 
 or clone and point Claude Code at the local path:
 
 ```bash
-git clone https://github.com/noticedso/noticed-labs ~/code/noticed-labs
+git clone https://github.com/asknoticed/noticed-labs ~/code/noticed-labs
 /plugin marketplace add ~/code/noticed-labs
 /plugin install noticed-labs@noticed-labs
 ```

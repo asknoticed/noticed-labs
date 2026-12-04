@@ -12,7 +12,7 @@
       "description": "Two skills for disciplined, benchmark-driven optimization: query-optimization-lab and agent-eval-lab.",
       "category": "development",
       "source": "./",
-      "homepage": "https://github.com/noticedso/noticed-labs"
+      "homepage": "https://github.com/asknoticed/noticed-labs"
     }
   ]
 }
