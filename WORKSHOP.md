@@ -191,4 +191,4 @@ the skill encodes those three rules so they hold even when you're tired, the on-
 - [Anthropic public skills repo](https://github.com/anthropics/skills)
 - [Claude Code plugin marketplaces guide](https://code.claude.com/docs/en/plugin-marketplaces)
 - [obra/superpowers — community methodology](https://github.com/obra/superpowers)
-- [noticed-claw — sister repo on multi-tenant agent harness](https://github.com/noticedso/noticed-claw)
+- [noticed-claw — sister repo on multi-tenant agent harness](https://github.com/asknoticed/noticed-claw)

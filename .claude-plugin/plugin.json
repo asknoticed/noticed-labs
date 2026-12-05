@@ -6,8 +6,8 @@
     "name": "noticed",
     "url": "https://noticed.so"
   },
-  "homepage": "https://github.com/noticedso/noticed-labs",
-  "repository": "https://github.com/noticedso/noticed-labs",
+  "homepage": "https://github.com/asknoticed/noticed-labs",
+  "repository": "https://github.com/asknoticed/noticed-labs",
   "license": "MIT",
   "keywords": [
     "claude-code",
